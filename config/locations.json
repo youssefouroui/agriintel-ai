@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "city": "beni_mellal",
+        "latitude": 32.40,
+        "longitude": -6.45
+    },
+    {
+        "id": 2,
+        "city": "agadir",
+        "latitude": 30.42,
+        "longitude": -9.60
+    },
+    {
+        "id": 3,
+        "city": "marrakech",
+        "latitude": 31.63,
+        "longitude": -8.00
+    },
+    {
+        "id": 4,
+        "city": "casablanca",
+        "latitude": 33.57,
+        "longitude": -7.59
+    },
+    {
+        "id": 5,
+        "city": "rabat",
+        "latitude": 34.02,
+        "longitude": -6.84
+    },
+    {
+        "id": 6,
+        "city": "fes",
+        "latitude": 34.03,
+        "longitude": -5.00
+    },
+    {
+        "id": 7,
+        "city": "meknes",
+        "latitude": 33.89,
+        "longitude": -5.55
+    },
+    {
+        "id": 8,
+        "city": "tanger",
+        "latitude": 35.76,
+        "longitude": -5.83
+    },
+    {
+        "id": 9,
+        "city": "oujda",
+        "latitude": 34.68,
+        "longitude": -1.91
+    },
+    {
+        "id": 10,
+        "city": "errachidia",
+        "latitude": 31.93,
+        "longitude": -4.42
+    }
+]

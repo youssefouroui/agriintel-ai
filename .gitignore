@@ -6,3 +6,22 @@ data/
 logs/
 .ipynb_checkpoints/
 
+# Generated results
+results/
+resultats_cours/
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+*.pyo
+*.pyd
+
+# Environment variables
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
